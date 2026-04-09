@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DocSafe Privacy Policy</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg: #f5efe3;
+            --surface: rgba(255, 251, 245, 0.9);
+            --text: #18201e;
+            --muted: #5f655f;
+            --accent: #1f5a4f;
+            --accent-soft: #d6f0e4;
+            --border: rgba(24, 32, 30, 0.12);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #101715;
+                --surface: rgba(24, 32, 30, 0.92);
+                --text: #e8e4dd;
+                --muted: #c2c8c0;
+                --accent: #9ad7c1;
+                --accent-soft: rgba(154, 215, 193, 0.12);
+                --border: rgba(232, 228, 221, 0.12);
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, "Times New Roman", serif;
+            background:
+                radial-gradient(circle at top right, rgba(231, 165, 104, 0.18), transparent 22%),
+                linear-gradient(180deg, #e7f1ec 0%, var(--bg) 24%, var(--bg) 100%);
+            color: var(--text);
+            line-height: 1.65;
+        }
+
+        main {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 40px 20px 72px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 28px;
+            padding: 28px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 24px 60px rgba(16, 23, 21, 0.08);
+        }
+
+        h1, h2 {
+            line-height: 1.2;
+            margin: 0 0 16px;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            margin-top: 28px;
+        }
+
+        p, li {
+            font-family: Inter, Arial, sans-serif;
+            font-size: 1rem;
+        }
+
+        .eyebrow {
+            display: inline-block;
+            margin-bottom: 14px;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            font: 600 0.9rem/1 Inter, Arial, sans-serif;
+            letter-spacing: 0.02em;
+        }
+
+        .meta {
+            color: var(--muted);
+            font-family: Inter, Arial, sans-serif;
+            margin-bottom: 8px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 0.95em;
+        }
+
+        .notice {
+            border-left: 4px solid var(--accent);
+            padding: 14px 16px;
+            border-radius: 16px;
+            background: var(--accent-soft);
+            font-family: Inter, Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+<main>
+    <section class="card">
+        <div class="eyebrow">DocSafe</div>
+        <h1>Privacy Policy</h1>
+        <p class="meta">Last updated: April 9, 2026</p>
+
+        <p>
+            This Privacy Policy explains how DocSafe ("the App") handles information when you use it.
+            DocSafe is provided by <strong>Zen</strong>.
+        </p>
+
+        <h2>Information We Collect</h2>
+        <p>DocSafe is designed to help you capture document scans and upload them to your own NAS or server.</p>
+        <ul>
+            <li>Camera data: The App uses your device camera to capture document images when you choose to scan a document.</li>
+            <li>Configuration data: The App stores your configured NAS hostname and port locally on your device so it can connect to your chosen server.</li>
+            <li>Document files: The App processes captured images on your device and, when you choose to upload, sends the resulting JPEG or PDF file to the NAS or server that you configured.</li>
+            <li>Network state related to Tailscale: The App checks whether a Tailscale network interface is available on your device in order to determine whether your configured server may be reachable.</li>
+        </ul>
+
+        <h2>Information We Do Not Collect</h2>
+        <ul>
+            <li>We do not require you to create an account.</li>
+            <li>We do not collect analytics or advertising identifiers.</li>
+            <li>We do not sell your personal data.</li>
+            <li>We do not upload your documents to our own servers.</li>
+        </ul>
+
+        <h2>How We Use Information</h2>
+        <p>DocSafe uses information only to provide the App's core features, including:</p>
+        <ul>
+            <li>Capturing and preparing scans</li>
+            <li>Creating JPEG or PDF files</li>
+            <li>Connecting to the NAS or server address you provide</li>
+            <li>Uploading scans to that destination when you choose to do so</li>
+            <li>Testing whether your configured server is reachable</li>
+        </ul>
+
+        <h2>Where Data Is Stored</h2>
+        <ul>
+            <li>Your NAS hostname and port are stored locally on your device using app preferences.</li>
+            <li>Captured scans are processed in the App and uploaded only to the server or NAS you configure.</li>
+            <li>We do not operate a cloud service for DocSafe that stores your scanned documents.</li>
+        </ul>
+
+        <h2>Data Sharing</h2>
+        <p>
+            DocSafe shares data only with the destination server or NAS that you configure. In other words,
+            when you upload a scan, the file is sent to your own configured endpoint.
+        </p>
+
+        <h2>Permissions</h2>
+        <p>DocSafe currently uses the following permissions:</p>
+        <ul>
+            <li><code>CAMERA</code>: Used to capture document scans.</li>
+            <li><code>INTERNET</code>: Used to connect to your configured NAS or server.</li>
+        </ul>
+
+        <h2>Security</h2>
+        <p>
+            The App is intended to connect to your chosen server over your own network setup. You are responsible
+            for the security of the NAS or server you configure, including any Tailscale, TLS, firewall, or access controls.
+        </p>
+
+        <h2>Children's Privacy</h2>
+        <p>
+            DocSafe is not directed to children under 13. We do not knowingly collect personal information from children.
+        </p>
+
+        <h2>Changes to This Policy</h2>
+        <p>
+            We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date on this page.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+            If you have questions about this Privacy Policy, contact:
+            <a href="mailto:zenforwork27@gmail.com">zenforwork27@gmail.com</a>
+        </p>
+    </section>
+</main>
+</body>
+</html>
